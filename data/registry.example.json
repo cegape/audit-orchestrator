@@ -1,5 +1,5 @@
 {
-  "_comment": "EXEMPLE de registre. Ne contient AUCUNE donnée réelle. Copiez ce fichier en data/registry.json (gitignored) et remplissez-le, ou récupérez le registre réel depuis le repo privé audit-registry.",
+  "_comment": "EXEMPLE de registre. Ne contient AUCUNE donnée réelle. Copiez ce fichier en data/registry.json (gitignored) et remplissez-le, ou récupérez le registre réel depuis le repo privé audit-registry. NE JAMAIS committer d'identifiants/mots de passe.",
   "confluence": {
     "site": "monorg.atlassian.net",
     "cloudId": "monorg.atlassian.net",
@@ -9,8 +9,8 @@
     "centralPageTitle": "Audits transverses — Nos logiciels (page centrale)"
   },
   "software": [
-    { "name": "MonLogiciel",  "usage": "commercial", "dir": "mon-logiciel",  "pilote": "Prénom Nom", "repos": ["https://git.exemple/org/mon-logiciel.git"] },
-    { "name": "AutreOutil",   "usage": "interne",    "dir": "autre-outil",   "pilote": "Prénom Nom", "repos": ["https://git.exemple/org/autre-outil.git"] }
+    { "name": "MonLogiciel",  "usage": "commercial", "dir": "mon-logiciel",  "pilote": "Prénom Nom", "url": "https://recette.exemple.fr/app/", "urlNote": "recette", "repos": ["https://git.exemple/org/mon-logiciel.git"] },
+    { "name": "AutreOutil",   "usage": "interne",    "dir": "autre-outil",   "pilote": "Prénom Nom", "url": "https://10.0.0.1/app/",           "urlNote": "réseau interne / VPN", "repos": ["https://git.exemple/org/autre-outil.git"] }
   ],
   "pages": [
     {
