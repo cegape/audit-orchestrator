@@ -1,0 +1,42 @@
+{
+  "_comment": "EXEMPLE de registre. Ne contient AUCUNE donnée réelle. Copiez ce fichier en data/registry.json (gitignored) et remplissez-le, ou récupérez le registre réel depuis le repo privé audit-registry.",
+  "confluence": {
+    "site": "monorg.atlassian.net",
+    "cloudId": "monorg.atlassian.net",
+    "spaceKey": "XX",
+    "spaceName": "Nom de l'espace",
+    "centralPageId": "000000000",
+    "centralPageTitle": "Audits transverses — Nos logiciels (page centrale)"
+  },
+  "software": [
+    { "name": "MonLogiciel",  "usage": "commercial", "dir": "mon-logiciel",  "pilote": "Prénom Nom", "repos": ["https://git.exemple/org/mon-logiciel.git"] },
+    { "name": "AutreOutil",   "usage": "interne",    "dir": "autre-outil",   "pilote": "Prénom Nom", "repos": ["https://git.exemple/org/autre-outil.git"] }
+  ],
+  "pages": [
+    {
+      "key": "stack-technique",
+      "title": "Stack technique de chaque logiciel",
+      "pageId": "000000000",
+      "parentId": "000000000",
+      "scope": "all-software",
+      "updateCommand": "/audit-stack-update",
+      "method": "audit-stack",
+      "methodRepo": "https://github.com/cegape/audit-stack",
+      "dimensions": ["Langages", "Backend / framework", "Frontend", "Build & deps", "Persistance", "Déploiement", "Tests"]
+    },
+    {
+      "key": "rgaa-accessibilite",
+      "title": "Accessibilité RGAA de chaque logiciel",
+      "pageId": "000000000",
+      "scope": "all-software",
+      "externalTool": "audit-rgaa"
+    },
+    {
+      "key": "anssi-pg078",
+      "title": "Suivi de conformité ANSSI — Authentification",
+      "pageId": "000000000",
+      "scope": "all-software",
+      "externalTool": "audit-anssi-pg078"
+    }
+  ]
+}

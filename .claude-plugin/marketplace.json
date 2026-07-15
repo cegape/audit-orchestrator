@@ -1,0 +1,20 @@
+{
+  "name": "cegape-audit-orchestrator",
+  "owner": {
+    "name": "Karim Cassam Chenaï",
+    "email": "karim.cassam@cegape.fr"
+  },
+  "metadata": {
+    "description": "Marketplace CEGAPE — orchestrateur d'audits transverses : lance les kits audit-stack / audit-anssi-pg078 / audit-rgaa sur plusieurs logiciels et met à jour les pages Confluence.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "audit-orchestrator",
+      "description": "Orchestrateur d'audits transverses. Lance un audit thématique (stack technique, sécurité ANSSI, accessibilité RGAA…) sur plusieurs logiciels en une action, et vérifie/met à jour les pages Confluence correspondantes. S'appuie sur les kits d'audit dédiés (audit-stack, audit-anssi-pg078, audit-rgaa). Le mapping logiciel→dépôt→page (données internes) vit dans un registre séparé (repo privé audit-registry).",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/audit-orchestrator"]
+    }
+  ]
+}

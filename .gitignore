@@ -1,0 +1,7 @@
+.DS_Store
+*.log
+__pycache__/
+.venv/
+*.local.json
+# Registre réel (données internes) — vit dans le repo privé audit-registry
+data/registry.json
